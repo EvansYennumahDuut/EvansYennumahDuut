@@ -17,7 +17,7 @@ Healthy vs diseased leaf classification on the PlantVillage dataset, comparing a
 
 ## Other work
 
-- **EYD Technologies platform**: full-stack company website (Python)
+- **[EYD Technologies platform](https://eydtechnologies.com)**: full-stack company website (Python)
 - **School management system**: built in Django, and earlier versions in PHP and JavaScript
 
 ## Tools I use
@@ -25,7 +25,7 @@ Healthy vs diseased leaf classification on the PlantVillage dataset, comparing a
 - **Languages:** Python · JavaScript · PHP · SQL · HTML/CSS
 - **ML and data:** PyTorch · torchvision · scikit-learn · pandas · NumPy · Matplotlib · Jupyter / Google Colab
 - **Web:** Django
-- **Tools:** Git · GitHub
+- **Tools:** Git · GitHub · Claude (AI assistant)
 
 ## Currently
 
